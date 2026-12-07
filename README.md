@@ -174,8 +174,8 @@ Fork and clone this repo.
 Create a `.env` file based on the [example](.env.example) and run
 
 ```bash
-yarn install
-yarn local
+npm install
+npm run local
 ```
 
 ## Preview Lighthouse results within the Netlify UI
