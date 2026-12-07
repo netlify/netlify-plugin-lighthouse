@@ -61,14 +61,15 @@
       "commit-msg": "commitlint -E HUSKY_GIT_PARAMS"
     }
   },
-  "resolutions": {
-    "koa": "^2.15.4",
+  "overrides": {
     "ws": "^8.17.1",
     "cookie": "^0.7.0",
     "tar-fs": "^2.1.4",
-    "cross-spawn": "^7.0.5",
-    "braces": "^3.0.3",
-    "@babel/helpers": "^7.26.10",
     "@koa/cors": "^5.0.0"
+  },
+  "allowScripts": {
+    "cypress@13.17.0": true,
+    "puppeteer@24.8.2": true,
+    "puppeteer@18.1.0": true
   }
 }

@@ -7,5 +7,5 @@
   "labels": ["area: dependencies"],
   "stabilityDays": 3,
   "prCreation": "not-pending",
-  "postUpdateOptions": ["yarnDedupeHighest"]
+  "postUpdateOptions": ["npmDedupe"]
 }
