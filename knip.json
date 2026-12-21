@@ -1,0 +1,4 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "project": ["src/**/*.js!", "test/**/*.js", "cypress/**/*.js", "*.{js,cjs}"]
+}

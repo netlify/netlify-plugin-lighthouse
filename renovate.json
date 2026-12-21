@@ -5,7 +5,7 @@
   "dependencyDashboard": true,
   "schedule": ["before 9am on Friday"],
   "labels": ["area: dependencies"],
-  "stabilityDays": 3,
+  "minimumReleaseAge": "3 days",
   "prCreation": "not-pending",
   "postUpdateOptions": ["npmDedupe"]
 }
