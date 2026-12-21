@@ -5,6 +5,13 @@
 
 * feat: reduce summary sent to only id and score ([#448](https://github.com/netlify/netlify-plugin-lighthouse/issues/448)) ([969cc58](https://github.com/netlify/netlify-plugin-lighthouse/commit/969cc589c33f53925ea26d47ae31a7d3152c58c0))
 
+## [6.0.6](https://github.com/netlify/netlify-plugin-lighthouse/compare/v6.0.5...v6.0.6) (2026-12-21)
+
+
+### Bug Fixes
+
+* use official token action ([#661](https://github.com/netlify/netlify-plugin-lighthouse/issues/661)) ([a76d476](https://github.com/netlify/netlify-plugin-lighthouse/commit/a76d476f460d7e4b183622f03fca0467b46ff8f8))
+
 ## [6.0.5](https://github.com/netlify/netlify-plugin-lighthouse/compare/v6.0.4...v6.0.5) (2026-12-21)
 
 
