@@ -28,6 +28,11 @@ jobs:
           node-version: ${{ matrix.node-version }}
           check-latest: true
           cache: npm
+      # npm 11 (pinned in packageManager) supports Node ^20.17 || >=22.9 only;
+      # the 18.x and 21.x jobs keep their bundled npm 10.
+      - name: use pinned npm
+        if: matrix.node-version == '20.x'
+        run: corepack enable npm
       - name: log versions
         run: node --version && npm --version
       - name: install dependencies
