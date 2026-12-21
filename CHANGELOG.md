@@ -11,12 +11,6 @@
 ### Bug Fixes
 
 * use official token action ([#661](https://github.com/netlify/netlify-plugin-lighthouse/issues/661)) ([a76d476](https://github.com/netlify/netlify-plugin-lighthouse/commit/a76d476f460d7e4b183622f03fca0467b46ff8f8))
-
-## [6.0.5](https://github.com/netlify/netlify-plugin-lighthouse/compare/v6.0.4...v6.0.5) (2026-12-21)
-
-
-### Bug Fixes
-
 * harden actions, use npm trusted publishing, add knip ([#659](https://github.com/netlify/netlify-plugin-lighthouse/issues/659)) ([0b39586](https://github.com/netlify/netlify-plugin-lighthouse/commit/0b395862ebffca49b7ab2ee17586bafbeacab7c0))
 
 ## [6.0.4](https://github.com/netlify/netlify-plugin-lighthouse/compare/v6.0.3...v6.0.4) (2025-11-12)
