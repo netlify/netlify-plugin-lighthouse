@@ -9,6 +9,7 @@ jobs:
   release-please:
     permissions:
       contents: read # needed by actions/checkout
+      id-token: write # needed by npm publish (trusted publishing over OIDC)
     runs-on: ubuntu-latest
     steps:
       - uses: navikt/github-app-token-generator@a9cd374e271b8aef573b8c16ac46c44fb89b02db # v1.1.1
@@ -33,10 +34,12 @@ jobs:
           check-latest: true
           registry-url: 'https://registry.npmjs.org'
         if: ${{ steps.release.outputs.releases_created }}
+      # trusted publishing needs npm >= 11.5.1; Node 20 bundles npm 10,
+      # so use the npm pinned in packageManager
+      - run: corepack enable npm
+        if: ${{ steps.release.outputs.releases_created }}
       - run: npm publish
         if: ${{ steps.release.outputs.releases_created }}
-        env:
-          NODE_AUTH_TOKEN: ${{secrets.NPM_TOKEN}}
       - uses: netlify/submit-build-plugin-action@6c35edad172156712ba07316afe4cf02615ac959 # v1.1.7
         if: ${{ steps.release.outputs.releases_created }}
         with:
